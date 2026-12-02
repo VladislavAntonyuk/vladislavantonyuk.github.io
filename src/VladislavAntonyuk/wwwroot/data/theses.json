@@ -97,5 +97,14 @@
 		"journal": "Матеріали Міжнародної науково-практичної інтернет-конференції «Тенденції та перспективи розвитку науки і освіти в умовах глобалізації»: зб. наук. праць. Переяслав, 2026. Вип. 134.",
 		"pages": "227-230",
 		"date": 2026
+	},
+	{
+		"id": 12,
+		"name": "Generating personalized web interfaces with large language models and the model context protocol",
+		"link": "https://mpzis.dnu.dp.ua/assets/docs/archive/MSSIS-2026.pdf",
+		"authors": [ "Krasnoshchok A. V.", "Antonyuk V. A." ],
+		"journal": "Математичне та програмне забезпечення інтелектуальних систем (МПЗІС-2026): тези доповідей XXIV міжнародної науково-практичної конференції, Дніпро",
+		"pages": "211-214",
+		"date": 2026
 	}
 ]
