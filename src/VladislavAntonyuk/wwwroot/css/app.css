@@ -176,6 +176,10 @@ a:focus-visible, button:focus-visible {
 	height: auto;
 }
 
+.drawer-badges .side-image-round {
+	width: 110px;
+}
+
 .bmc-link {
 	display: inline-block;
 	transition: transform .2s var(--ease), filter .2s var(--ease);
